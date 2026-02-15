@@ -1,0 +1,17 @@
+F:\Quest Task\src\payments-service\PaymentsService.Application\obj\Debug\net8.0\PaymentsService.Application.csproj.AssemblyReference.cache
+F:\Quest Task\src\payments-service\PaymentsService.Application\obj\Debug\net8.0\PaymentsService.Application.GeneratedMSBuildEditorConfig.editorconfig
+F:\Quest Task\src\payments-service\PaymentsService.Application\obj\Debug\net8.0\PaymentsService.Application.AssemblyInfoInputs.cache
+F:\Quest Task\src\payments-service\PaymentsService.Application\obj\Debug\net8.0\PaymentsService.Application.AssemblyInfo.cs
+F:\Quest Task\src\payments-service\PaymentsService.Application\obj\Debug\net8.0\PaymentsService.Application.csproj.CoreCompileInputs.cache
+F:\Quest Task\src\payments-service\PaymentsService.Application\bin\Debug\net8.0\PaymentsService.Application.deps.json
+F:\Quest Task\src\payments-service\PaymentsService.Application\bin\Debug\net8.0\PaymentsService.Application.dll
+F:\Quest Task\src\payments-service\PaymentsService.Application\bin\Debug\net8.0\PaymentsService.Application.pdb
+F:\Quest Task\src\payments-service\PaymentsService.Application\bin\Debug\net8.0\PaymentsService.Domain.dll
+F:\Quest Task\src\payments-service\PaymentsService.Application\bin\Debug\net8.0\SharedKernel.dll
+F:\Quest Task\src\payments-service\PaymentsService.Application\bin\Debug\net8.0\PaymentsService.Domain.pdb
+F:\Quest Task\src\payments-service\PaymentsService.Application\bin\Debug\net8.0\SharedKernel.pdb
+F:\Quest Task\src\payments-service\PaymentsService.Application\obj\Debug\net8.0\Payments.4F023AEF.Up2Date
+F:\Quest Task\src\payments-service\PaymentsService.Application\obj\Debug\net8.0\PaymentsService.Application.dll
+F:\Quest Task\src\payments-service\PaymentsService.Application\obj\Debug\net8.0\refint\PaymentsService.Application.dll
+F:\Quest Task\src\payments-service\PaymentsService.Application\obj\Debug\net8.0\PaymentsService.Application.pdb
+F:\Quest Task\src\payments-service\PaymentsService.Application\obj\Debug\net8.0\ref\PaymentsService.Application.dll

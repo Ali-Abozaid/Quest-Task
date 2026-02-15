@@ -1,0 +1,11 @@
+F:\Quest Task\src\transactions-service\TransactionsService.Domain\bin\Debug\net8.0\TransactionsService.Domain.deps.json
+F:\Quest Task\src\transactions-service\TransactionsService.Domain\bin\Debug\net8.0\TransactionsService.Domain.dll
+F:\Quest Task\src\transactions-service\TransactionsService.Domain\bin\Debug\net8.0\TransactionsService.Domain.pdb
+F:\Quest Task\src\transactions-service\TransactionsService.Domain\obj\Debug\net8.0\TransactionsService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+F:\Quest Task\src\transactions-service\TransactionsService.Domain\obj\Debug\net8.0\TransactionsService.Domain.AssemblyInfoInputs.cache
+F:\Quest Task\src\transactions-service\TransactionsService.Domain\obj\Debug\net8.0\TransactionsService.Domain.AssemblyInfo.cs
+F:\Quest Task\src\transactions-service\TransactionsService.Domain\obj\Debug\net8.0\TransactionsService.Domain.csproj.CoreCompileInputs.cache
+F:\Quest Task\src\transactions-service\TransactionsService.Domain\obj\Debug\net8.0\TransactionsService.Domain.dll
+F:\Quest Task\src\transactions-service\TransactionsService.Domain\obj\Debug\net8.0\refint\TransactionsService.Domain.dll
+F:\Quest Task\src\transactions-service\TransactionsService.Domain\obj\Debug\net8.0\TransactionsService.Domain.pdb
+F:\Quest Task\src\transactions-service\TransactionsService.Domain\obj\Debug\net8.0\ref\TransactionsService.Domain.dll

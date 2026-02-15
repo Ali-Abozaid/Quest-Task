@@ -1,0 +1,12 @@
+F:\Quest Task\src\shared\SharedKernel\bin\Debug\net8.0\SharedKernel.deps.json
+F:\Quest Task\src\shared\SharedKernel\bin\Debug\net8.0\SharedKernel.dll
+F:\Quest Task\src\shared\SharedKernel\bin\Debug\net8.0\SharedKernel.pdb
+F:\Quest Task\src\shared\SharedKernel\obj\Debug\net8.0\SharedKernel.GeneratedMSBuildEditorConfig.editorconfig
+F:\Quest Task\src\shared\SharedKernel\obj\Debug\net8.0\SharedKernel.AssemblyInfoInputs.cache
+F:\Quest Task\src\shared\SharedKernel\obj\Debug\net8.0\SharedKernel.AssemblyInfo.cs
+F:\Quest Task\src\shared\SharedKernel\obj\Debug\net8.0\SharedKernel.csproj.CoreCompileInputs.cache
+F:\Quest Task\src\shared\SharedKernel\obj\Debug\net8.0\SharedKernel.dll
+F:\Quest Task\src\shared\SharedKernel\obj\Debug\net8.0\refint\SharedKernel.dll
+F:\Quest Task\src\shared\SharedKernel\obj\Debug\net8.0\SharedKernel.pdb
+F:\Quest Task\src\shared\SharedKernel\obj\Debug\net8.0\ref\SharedKernel.dll
+F:\Quest Task\src\shared\SharedKernel\obj\Debug\net8.0\SharedKernel.csproj.AssemblyReference.cache

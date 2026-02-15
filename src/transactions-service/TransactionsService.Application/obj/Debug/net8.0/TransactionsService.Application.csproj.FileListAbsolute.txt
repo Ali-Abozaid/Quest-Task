@@ -1,0 +1,17 @@
+F:\Quest Task\src\transactions-service\TransactionsService.Application\obj\Debug\net8.0\TransactionsService.Application.csproj.AssemblyReference.cache
+F:\Quest Task\src\transactions-service\TransactionsService.Application\obj\Debug\net8.0\TransactionsService.Application.GeneratedMSBuildEditorConfig.editorconfig
+F:\Quest Task\src\transactions-service\TransactionsService.Application\obj\Debug\net8.0\TransactionsService.Application.AssemblyInfoInputs.cache
+F:\Quest Task\src\transactions-service\TransactionsService.Application\obj\Debug\net8.0\TransactionsService.Application.AssemblyInfo.cs
+F:\Quest Task\src\transactions-service\TransactionsService.Application\obj\Debug\net8.0\TransactionsService.Application.csproj.CoreCompileInputs.cache
+F:\Quest Task\src\transactions-service\TransactionsService.Application\bin\Debug\net8.0\TransactionsService.Application.deps.json
+F:\Quest Task\src\transactions-service\TransactionsService.Application\bin\Debug\net8.0\TransactionsService.Application.dll
+F:\Quest Task\src\transactions-service\TransactionsService.Application\bin\Debug\net8.0\TransactionsService.Application.pdb
+F:\Quest Task\src\transactions-service\TransactionsService.Application\bin\Debug\net8.0\SharedKernel.dll
+F:\Quest Task\src\transactions-service\TransactionsService.Application\bin\Debug\net8.0\TransactionsService.Domain.dll
+F:\Quest Task\src\transactions-service\TransactionsService.Application\bin\Debug\net8.0\TransactionsService.Domain.pdb
+F:\Quest Task\src\transactions-service\TransactionsService.Application\bin\Debug\net8.0\SharedKernel.pdb
+F:\Quest Task\src\transactions-service\TransactionsService.Application\obj\Debug\net8.0\Transact.CE946DC1.Up2Date
+F:\Quest Task\src\transactions-service\TransactionsService.Application\obj\Debug\net8.0\TransactionsService.Application.dll
+F:\Quest Task\src\transactions-service\TransactionsService.Application\obj\Debug\net8.0\refint\TransactionsService.Application.dll
+F:\Quest Task\src\transactions-service\TransactionsService.Application\obj\Debug\net8.0\TransactionsService.Application.pdb
+F:\Quest Task\src\transactions-service\TransactionsService.Application\obj\Debug\net8.0\ref\TransactionsService.Application.dll

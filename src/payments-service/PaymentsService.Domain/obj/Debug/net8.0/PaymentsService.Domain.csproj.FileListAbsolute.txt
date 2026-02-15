@@ -1,0 +1,11 @@
+F:\Quest Task\src\payments-service\PaymentsService.Domain\bin\Debug\net8.0\PaymentsService.Domain.deps.json
+F:\Quest Task\src\payments-service\PaymentsService.Domain\bin\Debug\net8.0\PaymentsService.Domain.dll
+F:\Quest Task\src\payments-service\PaymentsService.Domain\bin\Debug\net8.0\PaymentsService.Domain.pdb
+F:\Quest Task\src\payments-service\PaymentsService.Domain\obj\Debug\net8.0\PaymentsService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+F:\Quest Task\src\payments-service\PaymentsService.Domain\obj\Debug\net8.0\PaymentsService.Domain.AssemblyInfoInputs.cache
+F:\Quest Task\src\payments-service\PaymentsService.Domain\obj\Debug\net8.0\PaymentsService.Domain.AssemblyInfo.cs
+F:\Quest Task\src\payments-service\PaymentsService.Domain\obj\Debug\net8.0\PaymentsService.Domain.csproj.CoreCompileInputs.cache
+F:\Quest Task\src\payments-service\PaymentsService.Domain\obj\Debug\net8.0\PaymentsService.Domain.dll
+F:\Quest Task\src\payments-service\PaymentsService.Domain\obj\Debug\net8.0\refint\PaymentsService.Domain.dll
+F:\Quest Task\src\payments-service\PaymentsService.Domain\obj\Debug\net8.0\PaymentsService.Domain.pdb
+F:\Quest Task\src\payments-service\PaymentsService.Domain\obj\Debug\net8.0\ref\PaymentsService.Domain.dll
